@@ -1,0 +1,3 @@
+# Local-only defaults (property name, target queries). Never publish.
+config.local.json
+__pycache__/
